@@ -10,6 +10,10 @@ Aplicación nativa de Android desarrollada en **Java y Kotlin** con interfaz **M
 
 ## Capturas / Demo
 
+![Registro de personas en el emulador Android](docs/screenshots/main.png)
+
+![Listado dinámico de personas y confirmación Toast](docs/screenshots/listado.png)
+
 ### Flujo de Pantallas y Persistencia
 
 ```mermaid
@@ -79,8 +83,8 @@ También se puede abrir la carpeta directamente en **Android Studio** y ejecutar
 
 | Indicador | Valor |
 |---|---|
-| Commits totales | 4 |
-| Issues/PRs fusionados | 0 (desarrollo incremental por sesiones de clase) |
+| Commits totales | 5 |
+| Issues/PRs fusionados | 0 / 1 (PR pendiente en `docs/agrega-capturas-app`) |
 | Cobertura de pruebas | Prueba instrumentada end-to-end del flujo CRUD (`PersonButtonsTest.java`) + pruebas unitarias base (`ExampleUnitTest.kt`) |
 | Última actualización | 2026-12-17 |
 
